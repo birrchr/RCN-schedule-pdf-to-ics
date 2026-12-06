@@ -7,13 +7,12 @@ Turn an **RCN (Navy) Curling Club** "My Personal Schedule" PDF (printed from cur
 
 ## For club members
 
-1. On https://curlnavy.com/
-- Login →
-- Member Area+ →
-- My Curling →
-- My Schedule
-  - Find the button that says "Print My Schedule". This will pop up a pdf of your schedule. Save this somewhere because you need it for step 2. 
-2. Drop the PDF in the box. It will find your games and then give you an option to **Download calendar file**.
+1. Get your schedule PDF:
+   1. Go to https://curlnavy.com/ and **Login**.
+   2. Go to **Member Area+** → **My Curling** → **My Schedule**.
+   3. Click the **Print My Schedule** button. A PDF of your schedule pops up.
+   4. Save that PDF to your computer or phone. You'll need it for step 2.
+2. Drop the PDF in the box on the website. It finds your games and gives you a **Download calendar file** button.
 3. Import the `.ics` into your calendar app.
 
 Each event:
